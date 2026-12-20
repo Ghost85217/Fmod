@@ -35,8 +35,11 @@
       box-shadow: 0 8px 22px rgba(52,120,246,.25);
     }
     .install:active { transform: scale(.98); }
+    .manifest-link {
+      display: inline-block; margin-top: 14px; color: #93c5fd; font-size: 13px; text-decoration: none;
+    }
     .steps {
-      margin-top: 26px; padding: 18px; text-align: left; border-radius: 16px;
+      margin-top: 22px; padding: 18px; text-align: left; border-radius: 16px;
       background: rgba(15,23,42,.55); color: #dbeafe; font-size: 14px; line-height: 1.8;
     }
     .steps strong { color: white; }
@@ -49,11 +52,16 @@
     </div>
     <h1>Install Fmod</h1>
     <p class="sub">Tap the button below to start the iOS / iPadOS installation (v8.51.0).</p>
-    <a class="install" href="itms-services://?action=download-manifest&url=https%3A%2F%2Fghost85217.github.io%2FFmode%2Ffmod.plist">Install Now</a>
+    <a
+      class="install"
+      href="itms-services://?action=download-manifest&url=https%3A%2F%2Fghost8527.github.io%2FFmod%2Ffmod.plist"
+      rel="nofollow"
+    >Install Now</a>
+    <a class="manifest-link" href="./fmod.plist" target="_blank" rel="noopener">Open fmod.plist (debug)</a>
     <section class="steps">
       <strong>How to install:</strong><br>
-      1. Tap <strong>Install Now</strong>.<br>
-      2. After you tap "Install Now" and then "Install", exit to the home screen and wait for the app to finish installing.
+      1. Open this page in <strong>Safari</strong>.<br>
+      2. Tap <strong>Install Now</strong> and confirm <strong>Install</strong> on the iOS prompt.
     </section>
   </main>
 </body>
